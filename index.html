@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ping | Coming Soon</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <style>
+    /* General Styles */
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #333;
+    }
+
+    p {
+      color: #666;
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    /* Form Styles */
+    form {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      width: 100%;
+      max-width: 450px;
+    }
+
+    input[type="email"] {
+      flex: 1;
+      padding: 12px 15px;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      outline: none;
+      transition: border 0.3s;
+    }
+
+    input[type="email"]:focus {
+      border-color: #4a90e2;
+    }
+
+    button {
+      background: #4a90e2;
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #357ab8;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 30px;
+      font-size: 0.9rem;
+      color: #999;
+    }
+
+    .attribution a {
+      color: #4a90e2;
+      text-decoration: none;
+    }
+
+    .attribution a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>We are launching soon!</h1>
+  <p>Subscribe and get notified when we go live 🚀</p>
+
+  <!-- Subscription Form -->
+  <form id="subscribeForm">
+    <input type="email" id="email" placeholder="Enter your email" required>
+    <button type="submit">Notify Me</button>
+  </form>
+
+  <p id="message" style="color:green; margin-top:15px; display:none;">Thank you! You’ll be notified.</p>
+
+  <footer>
+    <p class="attribution">
+      &copy; Copyright Ping. All rights reserved. <br>
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="#">Obinna Samuel</a>.
+    </p>
+  </footer>
+
+  <script>
+    // Simple form validation
+    document.getElementById("subscribeForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const email = document.getElementById("email").value;
+      const message = document.getElementById("message");
+
+      if (email.includes("@") && email.includes(".")) {
+        message.style.display = "block";
+        message.style.color = "green";
+        message.textContent = "Thank you! You’ll be notified.";
+      } else {
+        message.style.display = "block";
+        message.style.color = "red";
+        message.textContent = "Please enter a valid email address.";
+      }
+    });
+  </script>
+
+</body>
+</html>

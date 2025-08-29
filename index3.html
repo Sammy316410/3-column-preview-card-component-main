@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ping | Coming Soon</title>
+  <link rel="stylesheet" href="style2.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <main>
+    <!-- Logo -->
+    <h2 class="logo">PING<span class="dot">.</span></h2>
+
+    <!-- Heading -->
+    <h1>We are launching <strong>soon!</strong></h1>
+    <p class="sub-text">Subscribe and get notified</p>
+
+    <!-- Form -->
+    <form id="subscribeForm" class="form">
+      <input type="email" id="email" placeholder="Your email address..." required />
+      <button type="submit">Notify Me</button>
+    </form>
+    <p id="message" class="message"></p>
+
+    <!-- Illustration -->
+    <img src="./images/illustration-dashboard.png" alt="Dashboard illustration" class="illustration" />
+
+    <!-- Social Icons -->
+    <div class="socials">
+      <a href="#"><img src="./images/icon-facebook.svg" alt="Facebook" /></a>
+      <a href="#"><img src="./images/icon-twitter.svg" alt="Twitter" /></a>
+      <a href="#"><img src="./images/icon-instagram.svg" alt="Instagram" /></a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; Copyright Ping. All rights reserved.</p>
+    </footer>
+  </main>
+
+  <script>
+    // Email validation
+    const form = document.getElementById("subscribeForm");
+    const email = document.getElementById("email");
+    const message = document.getElementById("message");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (email.value.includes("@") && email.value.includes(".")) {
+        message.textContent = "Thank you! You’ll be notified.";
+        message.style.color = "green";
+      } else {
+        message.textContent = "Please enter a valid email address.";
+        message.style.color = "red";
+      }
+    });
+  </script>
+</body>
+</html>

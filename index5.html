@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Categories</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+
+  <div class="grid grid-cols-1 md:grid-cols-3 max-w-5xl rounded-xl overflow-hidden shadow-lg">
+    
+    <!-- Sedans -->
+    <div class="bg-orange-500 p-8 text-white hover:shadow-2xl transition transform hover:-translate-y-1">
+      <div class="mb-6">
+        <div class="w-16 h-16 rounded-full bg-black bg-opacity-20 flex items-center justify-center">
+          <!-- Sedan Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-8 h-8 opacity-90" viewBox="0 0 24 24">
+            <path d="M4 13h16l-2-5H6l-2 5zm0 2v2h2v-2H4zm14 0v2h2v-2h-2zM6 8h12l2 5h-2v3H6v-3H4l2-5z"/>
+          </svg>
+        </div>
+      </div>
+      <h2 class="text-2xl font-bold mb-4">SEDANS</h2>
+      <p class="mb-6 text-sm leading-relaxed">
+        Choose a sedan for its affordability and excellent fuel economy. Ideal for cruising in the city or on your next road trip.
+      </p>
+      <a href="https://www.bmw.com" target="_blank" 
+         class="inline-block bg-white text-orange-500 font-semibold px-6 py-2 rounded-full hover:bg-gray-100 transition">
+        Learn More
+      </a>
+    </div>
+
+    <!-- SUVs -->
+    <div class="bg-teal-600 p-8 text-white hover:shadow-2xl transition transform hover:-translate-y-1">
+      <div class="mb-6">
+        <div class="w-16 h-16 rounded-full bg-black bg-opacity-20 flex items-center justify-center">
+          <!-- SUV Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-8 h-8 opacity-90" viewBox="0 0 24 24">
+            <path d="M4 11h16l-1.5-4.5h-13L4 11zm0 2v2h2v-2H4zm14 0v2h2v-2h-2zM6.5 6h11l2 6H18v3H6v-3H4.5l2-6z"/>
+          </svg>
+        </div>
+      </div>
+      <h2 class="text-2xl font-bold mb-4">SUVS</h2>
+      <p class="mb-6 text-sm leading-relaxed">
+        Take an SUV for its spacious interior, power, and versatility. Perfect for your next family vacation and off-road adventures.
+      </p>
+      <a href="https://www.hyundai.co.uk" target="_blank" 
+         class="inline-block bg-white text-teal-600 font-semibold px-6 py-2 rounded-full hover:bg-gray-100 transition">
+        Learn More
+      </a>
+    </div>
+
+    <!-- Luxury -->
+    <div class="bg-cyan-900 p-8 text-white hover:shadow-2xl transition transform hover:-translate-y-1">
+      <div class="mb-6">
+        <div class="w-16 h-16 rounded-full bg-black bg-opacity-20 flex items-center justify-center">
+          <!-- Luxury Car Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-8 h-8 opacity-90" viewBox="0 0 24 24">
+            <path d="M6 11h12l-1.5-4.5h-9L6 11zm0 2v2h2v-2H6zm10 0v2h2v-2h-2zM7.5 6h9l2 6H18v3H6v-3H5.5l2-6z"/>
+          </svg>
+        </div>
+      </div>
+      <h2 class="text-2xl font-bold mb-4">LUXURY</h2>
+      <p class="mb-6 text-sm leading-relaxed">
+        Cruise in the best car brands without the bloated prices. Enjoy the enhanced comfort of a luxury rental and arrive in style.
+      </p>
+      <a href="https://www.tesla.com" target="_blank" 
+         class="inline-block bg-white text-cyan-900 font-semibold px-6 py-2 rounded-full hover:bg-gray-100 transition">
+        Learn More
+      </a>
+    </div>
+
+  </div>
+
+</body>
+</html>
